@@ -80,7 +80,6 @@ These are the slrt models used in the demo to run the algorithms for SISO ANC in
 These are the slrt models used in the demo to run the algorithms for MIMO ANC in real time on a Speedgoat. To configure the parameters edit and run `Initialization_1x2x2.m`.
 
 ## Acknowledgements
-The precompiled MEX files in matlab code/ (rir_generator.mexw64 and rir_generator.mexmaci64) were compiled from the RIR-Generator project by Emanuël A. P. Habets, which implements the image-source method for generating room impulse responses. They are used in acoustic_paths_gen.m to simulate the primary and secondary acoustic paths.
-RIR-Generator is distributed under the MIT License; its copyright notice and license text are included in matlab code/RIR-Generator-LICENSE.txt.
+The precompiled MEX files (rir_generator.mexw64 and rir_generator.mexmaci64) were compiled from the RIR-Generator project by Emanuël A. P. Habets, which implements the image-source method for generating room impulse responses. RIR-Generator is distributed under the MIT License; its copyright notice and license text are included in Matlab/RIR-Generator-LICENSE.txt.
 
 
