@@ -20,7 +20,7 @@ This repository provides two ways to run the algorithm: a MATLAB script implemen
 ## Repository Contents
 
 ````text
-PIME-FxNLMS/
+GeIAEKF-MIMO-ANC/
 ├── Images/
 ├── Matlab/
 │   ├── Changing_acoustic_path/
